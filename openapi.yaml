@@ -4,7 +4,7 @@ info:
   version: 1.1.0
   summary: Say a person is OK, report a fall, set back-by and trip times, read check-on status, on their behalf.
   description: |
-    A person makes a key in FiveClose (You → Safety → More safety settings → Connected devices and services), ticks
+    A person makes a key in FiveClose (You → Connected devices → Another device or service (needs a key)), ticks
     what it may do, and gives it to your service. Every key may say "I'm OK"; falls, plans and status need the
     matching permission (scope). See README.md for when to send a signal, what the circle receives and how to store keys.
   contact:

@@ -28,7 +28,7 @@ One key per person, made by that person, with only the permissions they tick. No
 
 ## How it works
 
-1. The person opens FiveClose → **You** → **Safety** → **More safety settings** → **Connected devices and services**,
+1. The person opens FiveClose → **You** → **Connected devices** → **Another device or service (needs a key)**,
    types a name for your service (for example "Acme pendant"), ticks what it may do and taps **Make a key**.
 2. They copy the key (it is shown once) and paste it into your app's settings.
 3. Your **server** calls the API with that key.
@@ -55,14 +55,14 @@ Keys are made by the person, never by you: there is no partner sign-up, client i
 
 | | |
 |---|---|
-| Where | FiveClose app or [fiveclose.com](https://fiveclose.com): You → Safety → More safety settings → Connected devices and services |
+| Where | FiveClose app or [fiveclose.com](https://fiveclose.com): You → Connected devices → Another device or service (needs a key) |
 | Looks like | `fco_` followed by 200 to 300 URL-safe characters (`A-Z a-z 0-9 - _ .`). Treat it as opaque and allow up to 512. |
 | Lasts | Until the person removes it |
 | Per person | Up to 10 keys, one per device or service |
 
 Suggested wording for your app:
 
-> In FiveClose, go to **You → Safety → More safety settings → Connected devices and services**, name it
+> In FiveClose, go to **You → Connected devices → Another device or service (needs a key)**, name it
 > "*Your product*", tick **Report a fall**, tap **Make a key**, then paste the key here.
 
 Store the key like a password: on your server, encrypted at rest, never in logs, URLs or a shipped app binary.
